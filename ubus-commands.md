@@ -1,24 +1,24 @@
-I think not everyone is familiar how to retriev and analyse the ubus data, therefore we can provide a list of successful tested calls an the result of them.
+I think not everyone is familiar how to retrieve and analyse the ubus data, therefore we can provide a list of successfull tested calls an the result of them here:
+
 
 <details>
   <summary> - ubus call network.interface.wan status</summary>
 <p>
-
 ```json
   tbd...
 ```
-
 </p>
 </details>
 
+
 ***
+
 
 <details>
   <summary> - ubus call hostapd.wlanX get_clients</summary>
-  <p>
-
-  ```json
-  {
+<p>
+```json
+{
         "freq": 2422,
         "clients": {
                 "ec:fa:bc:9a:xx:xx": {
@@ -62,8 +62,7 @@ I think not everyone is familiar how to retriev and analyse the ubus data, there
                         "aid": 4
                 }
         }
-  }
+}
 ```
-
 </p>
 </details>
