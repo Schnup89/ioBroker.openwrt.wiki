@@ -5,7 +5,9 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
   <summary>ubus call network.interface.wan status</summary>
 <p>
 
-**ubus call network.interface dump** will get all available Interfaces!
+Get information for routed interfaces (e.g. wan, lan, tun)
+
+**ubus call network.interface dump** will get the information of all available interfaces!
 
 ```json
 {
@@ -91,8 +93,10 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 
 
 <details>
-  <summary>ubus call hostapd.wlanX get_clients</summary>
+  <summary>ubus call hostapd.wlan1 get_clients</summary>
 <p>
+
+Get information of connected wifi clients on wlanX
 
 ```json
 {
@@ -153,7 +157,7 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
   <summary>ubus call system board</summary>
 <p>
 
-Get board/hardware infromations
+Get board/hardware informations
 
 ```json
 {
