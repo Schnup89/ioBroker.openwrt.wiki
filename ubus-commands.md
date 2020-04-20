@@ -4,9 +4,11 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 <details>
   <summary> - ubus call network.interface.wan status</summary>
 <p>
+
 ```json
   tbd...
 ```
+
 </p>
 </details>
 
@@ -17,6 +19,7 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 <details>
   <summary> - ubus call hostapd.wlanX get_clients</summary>
 <p>
+
 ```json
 {
         "freq": 2422,
@@ -64,5 +67,6 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
         }
 }
 ```
+
 </p>
 </details>
