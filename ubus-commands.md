@@ -2,7 +2,7 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 
 
 <details>
-  <summary> - ubus call network.interface.wan status</summary>
+  <summary>ubus call network.interface.wan status</summary>
 <p>
 
 ```json
@@ -17,7 +17,7 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 
 
 <details>
-  <summary> - ubus call hostapd.wlanX get_clients</summary>
+  <summary>ubus call hostapd.wlanX get_clients</summary>
 <p>
 
 ```json
