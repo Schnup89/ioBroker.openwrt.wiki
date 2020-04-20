@@ -5,7 +5,7 @@ I think not everyone is familiar how to retriev and analyse the ubus data, there
 <p>
 
 ```json
-print("hello world!")
+  tbd...
 ```
 
 </p>
