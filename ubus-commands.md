@@ -153,6 +153,8 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
   <summary>ubus call system board</summary>
 <p>
 
+Get board/hardware infromations
+
 ```json
 {
         "kernel": "4.9.184",
@@ -178,6 +180,8 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 <details>
   <summary>ubus call system info</summary>
 <p>
+
+Get system informations like uptime and load
 
 ```json
 {
@@ -213,6 +217,7 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 <p>
 
 Gets detailed information for specific Interface
+
 Optional: Information for all present iunterfaces with "ubus call network.device status" [Without Parameter]
 
 ```json
