@@ -222,8 +222,8 @@ Get system informations like uptime and load
   <summary>ubus call network.device status '{ "name": "eth0" }'</summary>
 <p>
 
-Gets detailed information for specific Interface  
-Optional: Information for all present iunterfaces with **"ubus call network.device status"** [Without Parameter]
+Gets detailed information for a specific interface  
+Optional: Information for all present interfaces with **"ubus call network.device status"** [without parameter]
 
 ```json
 {
@@ -299,7 +299,7 @@ Optional: Information for all present iunterfaces with **"ubus call network.devi
   <summary>Template</summary>
 <p>
 
-Some words about what we will get with the Command
+Some words about what informations we will get with the Command
 
 ```json
 {
