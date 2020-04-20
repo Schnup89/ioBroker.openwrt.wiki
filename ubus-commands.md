@@ -2,11 +2,13 @@ I think not everyone is familiar how to retriev and analyse the ubus data, there
 
 <details>
   <summary> - ubus call network.interface.wan status</summary>
-`henlo`
+  ```json
+    tbd...
+  ```
 </details>
 
 ***
-`
+```json
 <details>
   <summary> - ubus call hostapd.wlanX get_clients</summary>
   {
@@ -54,4 +56,4 @@ I think not everyone is familiar how to retriev and analyse the ubus data, there
                 }
         }
   }
-`
+```
