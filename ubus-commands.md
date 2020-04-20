@@ -12,9 +12,12 @@ I think not everyone is familiar how to retriev and analyse the ubus data, there
 </details>
 
 ***
-```json
+
 <details>
   <summary> - ubus call hostapd.wlanX get_clients</summary>
+  <p>
+
+  ```json
   {
         "freq": 2422,
         "clients": {
@@ -60,18 +63,6 @@ I think not everyone is familiar how to retriev and analyse the ubus data, there
                 }
         }
   }
-```
-
-
-## collapsible markdown?
-
-<details><summary>CLICK ME</summary>
-<p>
-
-#### yes, even hidden code blocks!
-
-```python
-print("hello world!")
 ```
 
 </p>
