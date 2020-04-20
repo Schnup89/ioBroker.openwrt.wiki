@@ -2,9 +2,11 @@ I think not everyone is familiar how to retriev and analyse the ubus data, there
 
 <details>
   <summary> - ubus call network.interface.wan status</summary>
+<p>
   ```json
     tbd...
   ```
+</p>
 </details>
 
 ***
