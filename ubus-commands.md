@@ -209,8 +209,150 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 
 
 <details>
+  <summary>ubus call network.device status { "name": "eth0" }</summary>
+<p>
+
+Gets detailed information for specific Interface
+Optional: Information for all present iunterfaces with "ubus call network.device status" [Without Parameter]
+
+```json
+{
+                "eth0": {
+                "external": false,
+                "present": true,
+                "type": "Network device",
+                "up": true,
+                "carrier": true,
+                "link-advertising": [
+                        "1000baseT-F"
+                ],
+                "link-partner-advertising": [
+
+                ],
+                "link-supported": [
+                        "1000baseT-F"
+                ],
+                "speed": "1000F",
+                "autoneg": true,
+                "mtu": 1500,
+                "mtu6": 1500,
+                "macaddr": "a4:2b:b0:df:29:32",
+                "txqueuelen": 1000,
+                "ipv6": true,
+                "promisc": false,
+                "rpfilter": 0,
+                "acceptlocal": false,
+                "igmpversion": 0,
+                "mldversion": 0,
+                "neigh4reachabletime": 30000,
+                "neigh6reachabletime": 30000,
+                "neigh4gcstaletime": 60,
+                "neigh6gcstaletime": 60,
+                "neigh4locktime": 100,
+                "dadtransmits": 1,
+                "multicast": true,
+                "sendredirects": true,
+                "statistics": {
+                        "collisions": 0,
+                        "rx_frame_errors": 0,
+                        "tx_compressed": 0,
+                        "multicast": 0,
+                        "rx_length_errors": 0,
+                        "tx_dropped": 0,
+                        "rx_bytes": 3634566188,
+                        "rx_missed_errors": 0,
+                        "tx_errors": 0,
+                        "rx_compressed": 0,
+                        "rx_over_errors": 0,
+                        "tx_fifo_errors": 0,
+                        "rx_crc_errors": 0,
+                        "rx_packets": 195576618,
+                        "tx_heartbeat_errors": 0,
+                        "rx_dropped": 0,
+                        "tx_aborted_errors": 0,
+                        "tx_packets": 87054185,
+                        "rx_errors": 0,
+                        "tx_bytes": 1984252024,
+                        "tx_window_errors": 0,
+                        "rx_fifo_errors": 5182,
+                        "tx_carrier_errors": 0
+                }
+        },
+        "eth0.2": {
+                "external": false,
+                "present": true,
+                "type": "VLAN",
+                "up": true,
+                "carrier": true,
+                "link-advertising": [
+                        "1000baseT-F"
+                ],
+                "link-partner-advertising": [
+
+                ],
+                "link-supported": [
+                        "1000baseT-F"
+                ],
+                "speed": "1000F",
+                "autoneg": true,
+                "mtu": 1500,
+                "mtu6": 1500,
+                "macaddr": "a4:2b:b0:df:29:32",
+                "txqueuelen": 1000,
+                "ipv6": true,
+                "promisc": false,
+                "rpfilter": 0,
+                "acceptlocal": false,
+                "igmpversion": 0,
+                "mldversion": 0,
+                "neigh4reachabletime": 30000,
+                "neigh6reachabletime": 30000,
+                "neigh4gcstaletime": 60,
+                "neigh6gcstaletime": 60,
+                "neigh4locktime": 100,
+                "dadtransmits": 1,
+                "multicast": true,
+                "sendredirects": true,
+                "statistics": {
+                        "collisions": 0,
+                        "rx_frame_errors": 0,
+                        "tx_compressed": 0,
+                        "multicast": 931765,
+                        "rx_length_errors": 0,
+                        "tx_dropped": 0,
+                        "rx_bytes": 232763986943,
+                        "rx_missed_errors": 0,
+                        "tx_errors": 0,
+                        "rx_compressed": 0,
+                        "rx_over_errors": 0,
+                        "tx_fifo_errors": 0,
+                        "rx_crc_errors": 0,
+                        "rx_packets": 180794063,
+                        "tx_heartbeat_errors": 0,
+                        "rx_dropped": 0,
+                        "tx_aborted_errors": 0,
+                        "tx_packets": 76728485,
+                        "rx_errors": 0,
+                        "tx_bytes": 14146778952,
+                        "tx_window_errors": 0,
+                        "rx_fifo_errors": 0,
+                        "tx_carrier_errors": 0
+                }
+        },
+}
+```
+
+</details>
+
+
+***
+
+
+<details>
   <summary>Template</summary>
 <p>
+
+Some words about what we will get with the Command
 
 ```json
 {
