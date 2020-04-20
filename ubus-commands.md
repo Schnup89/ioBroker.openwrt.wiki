@@ -8,7 +8,7 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
   <summary>ubus call network.interface.wan status</summary>
 <p>
 
-Get information for routed interfaces (e.g. wan, lan, tun)
+Get information for routed interfaces (e.g. wan, lan, tun)  
 
 **ubus call network.interface dump** will get the information of all available interfaces!
 
