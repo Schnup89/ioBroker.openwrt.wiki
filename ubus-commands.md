@@ -144,3 +144,74 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 
 </p>
 </details>
+
+
+***
+
+
+<details>
+  <summary>ubus call system board</summary>
+<p>
+
+```json
+{
+        "kernel": "4.9.184",
+        "hostname": "OpenWrt",
+        "system": "Qualcomm Atheros QCA9558 ver 1 rev 0",
+        "model": "TP-Link Archer C7 v2",
+        "board_name": "archer-c7",
+        "release": {
+                "distribution": "OpenWrt",
+                "version": "18.06.4",
+                "revision": "r7808-ef686b7292",
+                "target": "ar71xx\/generic",
+                "description": "OpenWrt 18.06.4 r7808-ef686b7292"
+        }
+}
+```
+
+
+***
+
+
+<details>
+  <summary>ubus call system info</summary>
+<p>
+
+```json
+{
+        "localtime": 1587400204,
+        "uptime": 1192311,
+        "load": [
+                544,
+                3200,
+                160
+        ],
+        "memory": {
+                "total": 128270336,
+                "free": 73379840,
+                "shared": 1523712,
+                "buffered": 2412544
+        },
+        "swap": {
+                "total": 0,
+                "free": 0
+        }
+}
+
+```
+
+
+***
+
+
+<details>
+  <summary>Template</summary>
+<p>
+
+```json
+{
+        "temp": "late"
+}
+```
+
