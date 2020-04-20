@@ -169,6 +169,7 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
         }
 }
 ```
+</details>
 
 
 ***
@@ -201,6 +202,8 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 
 ```
 
+</details>
+
 
 ***
 
@@ -215,3 +218,4 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 }
 ```
 
+</details>
