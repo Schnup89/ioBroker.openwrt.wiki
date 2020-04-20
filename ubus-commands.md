@@ -9,7 +9,7 @@ I think not everyone is familiar how to retrieve and analyse the ubus data, ther
 <p>
 
 Get information for routed interfaces (e.g. wan, lan, tun)  
-**ubus call network.interface dump** will get the information of all available interfaces!
+**"ubus call network.interface dump"** will get the information of all available interfaces!
 
 ```json
 {
@@ -223,7 +223,7 @@ Get system informations like uptime and load
 <p>
 
 Gets detailed information for specific Interface  
-Optional: Information for all present iunterfaces with "ubus call network.device status" [Without Parameter]
+Optional: Information for all present iunterfaces with **"ubus call network.device status"** [Without Parameter]
 
 ```json
 {
