@@ -4,7 +4,7 @@ I think not everyone is familiar how to retriev and analyse the ubus data, there
   <summary> - ubus call network.interface.wan status</summary>
 <p>
 
-```python
+```json
 print("hello world!")
 ```
 
